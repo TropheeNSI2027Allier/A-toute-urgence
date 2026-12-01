@@ -5,7 +5,7 @@
 __pycache__/
 *.py[cod]
 venv/
-.venv/
+.venv
 
 # Fichiers temporaires
 *.log
