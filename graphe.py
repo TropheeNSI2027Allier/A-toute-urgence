@@ -1,14 +1,30 @@
-carte = {
-    "Hopital_Central": {"Place_Nord": 3, "Avenue_Sud": 4},
-    "Place_Nord": {"Hopital_Central": 3, "Quartier_Industriel": 5, "Pont_Ouest": 2, "Pont_Est": 7},
-    "Avenue_Sud": {"Hopital_Central": 4, "Pont_Ouest": 3, "Zone_Commerciale": 4},
-    "Pont_Ouest": {"Place_Nord": 2, "Avenue_Sud": 3, "Rive_Gauche": 6},
-    "Pont_Est": {"Rive_Droite": 5, "Place_Nord": 7},
-    "Quartier_Industriel": {"Place_Nord": 5, "Rive_Gauche": 4},
-    "Zone_Commerciale": {"Avenue_Sud": 4},
-    "Rive_Gauche": {"Pont_Ouest": 6, "Quartier_Industriel": 4},
-    "Rive_Droite": {"Pont_Est": 5}
+import random
+
+SOMMETS = {
+    "Hopital": (5, 5),
+    "Caserne": (1, 1),
+    "Mairie": (4, 2),
+    "Ecole": (8, 1),
+    "Gare": (9, 5),
+    "Parc": (2, 5),
+    "Stade": (1, 9),
+    "Marche": (5, 8),
+    "Usine": (9, 9),
+    "Pharmacie": (7, 6),
+    "Piscine": (3, 7),
+    "Cinema": (6, 3),
+    "Lycee": (8, 8),
+    "Musee": (2, 3),
+    "Port": (10, 2),
 }
+
+TAILLES = {1: 6, 2: 10, 3: 15}
+
+
+class Graphe:
+
+    def __init__(self, difficulte):
+
 
 if __name__ == "__main__":
     print("graphe ok")
