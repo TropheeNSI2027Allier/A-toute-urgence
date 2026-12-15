@@ -6,6 +6,7 @@ class Game:
     def __init__(self):
         self.__difficults = 0
         self.__time = 0
+        self.__start = 0
 
     '''
     Il y a que 3 difficultés :
@@ -26,6 +27,7 @@ class Game:
         self.__difficults = 0
 
     def get_time(self):
+        self.__time = time.monotonic() - self.start
         return self.__time
 
     def reset_time(self):
@@ -33,19 +35,8 @@ class Game:
             self.__time = 0
 
     def run_time(self):
-        self.reset_time()
-        start = time.perf_counter()
-        while self.__time != 0:
-            self.__time = self.__time + 1
-        end = time.perf_counter()
+        self.__start = time.monotonic()
 
 
 if __name__ == "__main__":
-    import time
-
-    start = time.time()
-    total = sum(range(1, 1001))
-    end = time.time()
-
-    print(f"sum={total}")
-    print(f"elapsed={end - start:.6f} seconds")
+    uwu = "Luka"
