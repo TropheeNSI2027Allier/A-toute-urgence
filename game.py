@@ -41,34 +41,11 @@ class Game:
 
 
 if __name__ == "__main__":
-    def chrono(duree):
-        """
-        Chronomètre qui affiche l'avancement en secondes.
-        :param duree: Durée totale en secondes (int)
-        """
-        if not isinstance(duree, int) or duree <= 0:
-            raise ValueError("La durée doit être un entier positif.")
+    import time
 
-        print(f"Chronomètre démarré pour {duree} secondes...")
-        start_time = time.time()
+    start = time.time()
+    total = sum(range(1, 1001))
+    end = time.time()
 
-        try:
-            for sec in range(1, duree + 1):
-                time.sleep(1)  # Attendre 1 seconde
-                elapsed = int(time.time() - start_time)
-                print(f"⏱ Temps écoulé : {elapsed} s / {duree} s")
-            print("✅ Chronomètre terminé.")
-        except KeyboardInterrupt:
-            print("\n⏹ Chronomètre interrompu par l'utilisateur.")
-
-
-    # Exemple d'utilisation
-    if __name__ == "__main__":
-        try:
-            duree_input = input("Entrez la durée en secondes : ")
-            duree = int(duree_input)
-            chrono(duree)
-        except ValueError:
-            print("Erreur : veuillez entrer un entier positif.")
-
-
+    print(f"sum={total}")
+    print(f"elapsed={end - start:.6f} seconds")
